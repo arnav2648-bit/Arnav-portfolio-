@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arnav Shandilya — ECE & VLSI Portfolio</title>
+<meta name="description" content="Arnav Shandilya is an ECE student at Lovely Professional University, focused on VLSI, semiconductor design and practical electronics projects.">
+<style>
+:root{--bg:#000;--fg:#f2f2f2;--mut:#9a9a9a;--line:#262626;--acc:#7cc4ff;--card:#0e0e0e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#000}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:rgba(0,0,0,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+nav{display:flex;gap:20px;color:var(--mut);font-size:14px}nav a:hover{color:var(--fg)}
+.btn{border:1px solid var(--fg);padding:9px 16px;border-radius:999px;font-size:14px}
+.btn.fill{background:var(--fg);color:#000}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center;padding:72px 0}
+h1{font-size:clamp(40px,7vw,76px);line-height:1.05;margin:0 0 20px;letter-spacing:-.02em}
+h1 small{display:block;font-size:.42em;font-weight:400;color:var(--mut);margin-top:14px;letter-spacing:0}
+h1 em{color:var(--acc)}
+.hero p{color:var(--mut);max-width:52ch}.cta{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.photo{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;border:1px solid var(--line)}
+.tag{color:var(--mut);font-size:14px;margin-top:12px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(26px,4vw,38px);margin:0 0 8px;letter-spacing:-.01em}
+.sub{color:var(--mut);margin:0 0 32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.card h3{margin:0 0 10px;font-size:20px}.card p{color:var(--mut);margin:0 0 16px;font-size(15px)
+.chips span{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:3px 12px;margin:0 6px 6px 0;font-size:13px;color:var(--mut)}
+.edu{border-left:2px solid var(--acc);padding-left:16px;margin-top:24px;color:var(--mut)}.edu b{display:block;color:var(--fg)}
+.skills h4{margin:0 0 10px;color:var(--acc);font-size:14px;font-weight:500}.skills div{line-height:2}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}footer nav{gap:16px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:40px 0}nav{display:none}.photo{max-width:340px}}
+</style></head>
+<body id="top">
+<a href="#main" style="position:absolute;left:-999px">Skip to content</a>
+<header><div class="wrap"><a href="#top"><b>Arnav Shandilya</b></a>
+<nav><a href="#projects">Projects</a><a href="#about">About</a><a href="#skills">Skills</a></nav>
+<a class="btn" href="mailto:arnav.shandilya1597@gmail.com">Email me ↗</a></div></header>
+<main id="main"><div class="wrap">
+<div class="hero"><div>
+<h1>Arnav Shandilya<small>Electronics student focused on <em>chip design</em></small></h1>
+<p>I study Electronics and Communication Engineering at Lovely Professional University, specialising in VLSI and Semiconductor Design. I build hardware projects to understand how electronics work in practice.</p>
+<div class="cta"><a class="btn fill" href="#projects">See my projects ↗</a><a class="btn" href="mailto:arnav.shandilya1597@gmail.com">Email me</a></div></div>
+<div><img class="photo" src="data:image/jpeg;base64,REPLACE_WITH_USER_PHOTO_BASE64" alt="Arnav Shandilya"><div class="tag">Punjab, India · Open to VLSI &amp; electronics internships</div></div></div>
+<section id="projects"><h2>Selected projects</h2><p class="sub">Hardware projects across measurement, robotics and electrical protection.</p>
+<div class="grid">
+<div class="card"><h3>ESP32 oscilloscope</h3><p>Exploring how an ESP32 can be used to observe changing electrical signals. The project brings together microcontroller programming and the fundamentals of waveform measurement.</p><div class="chips"><span>ESP32</span><span>Instrumentation</span></div></div>
+<div class="card"><h3>Medical medicine delivery rover</h3><p>A hardware project exploring medicine delivery with a mobile rover. It connects embedded systems with a practical use case in a medical setting.</p><div class="chips"><span>Robotics</span><span>Embedded systems</span></div></div>
+<div class="card"><h3>Electric load protection system</h3><p>Studying how electrical loads can be monitored and protected in domestic appliances. The project focuses on a familiar circuit problem with real household relevance.</p><div class="chips"><span>Circuits</span><span>Power protection</span></div></div>
+</div></section>
+<section id="about"><h2>About Arnav</h2><p class="sub">I’m a first-year ECE student interested in the path from digital electronics to ASIC design.</p>
+<p style="color:var(--mut);max-width:62ch">Semiconductor technology, embedded systems and circuit design are the areas I’m learning through coursework and hands-on projects. My aim is to develop the depth needed for an ASIC design role.</p>
+<div class="edu"><b>B.Tech, Electronics &amp; Communication Engineering</b>VLSI and Semiconductor Design<br>Lovely Professional University · 2026–Present</div></section>
+<section id="skills"><h2>Skills in use</h2><p class="sub">Tools and subjects I’m working with as I build a foundation in electronics.</p>
+<div class="grid skills">
+<div><h4>Programming</h4><div class="chips"><span>C Programming</span><span>Python</span></div></div>
+<div><h4>Hardware</h4><div class="chips"><span>Arduino</span><span>ESP32</span><span>Digital Electronics</span><span>Basic Circuit Design</span></div></div>
+<div><h4>Practice</h4><div class="chips"><span>Embedded Systems</span><span>Proteus</span><span>Tinkercad</span></div></div></div>
+<p style="margin-top:28px">My next step: an ASIC design internship.</p></section>
+<section id="contact"><h2>Contact Arnav</h2><p class="sub">I’m open to VLSI and semiconductor internships, electronics projects and learning opportunities.</p>
+<a class="btn fill" href="mailto:arnav.shandilya1597@gmail.com">Email me ↗</a></section>
+</div></main>
+<footer><div class="wrap"><span>© 2026 Arnav Shandilya</span><nav><a href="mailto:arnav.shandilya1597@gmail.com">Email</a></nav><span>Punjab, India</span></div></footer>
+</body></html>
